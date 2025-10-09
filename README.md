@@ -18,10 +18,10 @@ We standardized on a lightweight trunk-based development model with clear rules 
 
 Proposed a **trunk-based model**:
 
-main → always production-ready
-release ->for stabilization and hotfixes
-feature  -> short-lived, rebased before merge
-Hotfix -> dll for the instant fix.
+# main → always production-ready #
+# release ->for stabilization and hotfixes #
+# feature  -> short-lived, rebased before merge #
+# Hotfix -> dll for the instant fix. #
 Defined clear policies for merge vs. rebase and branch protections.
 
  Step 3: Roll Out with Tooling & Training
